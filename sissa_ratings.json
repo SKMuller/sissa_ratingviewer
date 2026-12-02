@@ -1,6 +1,6 @@
 {
     "club": "JSV SISSA",
-    "timestamp": "2026-12-01T09:22:02.174699",
+    "timestamp": "2026-12-02T04:06:07.321033",
     "players": [
         {
             "name": "Van Foreest, Jorden",
@@ -12,10 +12,7 @@
             "country": "NED",
             "birthday": "1999",
             "gender": "M",
-            "fide_id": "1039784",
-            "fide_rating": "2722",
-            "fide_games": "13",
-            "fide_change": "+7"
+            "fide_id": "1039784"
         },
         {
             "name": "Van Foreest, Lucas",
@@ -27,10 +24,7 @@
             "country": "NED",
             "birthday": "2001",
             "gender": "M",
-            "fide_id": "1039792",
-            "fide_rating": "2558",
-            "fide_games": "2",
-            "fide_change": "0"
+            "fide_id": "1039792"
         },
         {
             "name": "Dijkstra, Arjan",
@@ -42,10 +36,7 @@
             "country": "NED",
             "birthday": "1988",
             "gender": "M",
-            "fide_id": "1021389",
-            "fide_rating": "2149",
-            "fide_games": "1",
-            "fide_change": "+6"
+            "fide_id": "1021389"
         },
         {
             "name": "Salihbegovic, Edim",
@@ -57,10 +48,7 @@
             "country": "BIH",
             "birthday": "1982",
             "gender": "M",
-            "fide_id": "14403285",
-            "fide_rating": "2081",
-            "fide_games": "2",
-            "fide_change": "+15"
+            "fide_id": "14403285"
         },
         {
             "name": "Knol, Geon",
@@ -72,10 +60,7 @@
             "country": "NED",
             "birthday": "1981",
             "gender": "M",
-            "fide_id": "1012142",
-            "fide_rating": "2063",
-            "fide_games": "1",
-            "fide_change": "-9"
+            "fide_id": "1012142"
         },
         {
             "name": "Tromp, Pieter",
@@ -87,10 +72,7 @@
             "country": "NED",
             "birthday": "1990",
             "gender": "M",
-            "fide_id": "1026402",
-            "fide_rating": "2119",
-            "fide_games": "1",
-            "fide_change": "-10"
+            "fide_id": "1026402"
         },
         {
             "name": "De Jongh, Benno",
@@ -102,10 +84,7 @@
             "country": "NED",
             "birthday": "1980",
             "gender": "M",
-            "fide_id": "1059319",
-            "fide_rating": "2034",
-            "fide_games": "2",
-            "fide_change": "+16"
+            "fide_id": "1059319"
         },
         {
             "name": "Westerlaan, Sander",
@@ -117,10 +96,7 @@
             "country": "NED",
             "birthday": "1990",
             "gender": "M",
-            "fide_id": "1044346",
-            "fide_rating": "2056",
-            "fide_games": "2",
-            "fide_change": "-24"
+            "fide_id": "1044346"
         },
         {
             "name": "Muller, Kenneth",
@@ -132,10 +108,7 @@
             "country": "NED",
             "birthday": "1995",
             "gender": "M",
-            "fide_id": "1052977",
-            "fide_rating": "2013",
-            "fide_games": "2",
-            "fide_change": "+20"
+            "fide_id": "1052977"
         },
         {
             "name": "De Jong, Mathijs",
@@ -147,10 +120,7 @@
             "country": "NED",
             "birthday": "1988",
             "gender": "M",
-            "fide_id": "1067109",
-            "fide_rating": "2030",
-            "fide_games": "2",
-            "fide_change": "+2"
+            "fide_id": "1067109"
         },
         {
             "name": "Rookus, Sjoerd",
@@ -162,10 +132,7 @@
             "country": "NED",
             "birthday": "1993",
             "gender": "M",
-            "fide_id": "1055615",
-            "fide_rating": "1977",
-            "fide_games": "1",
-            "fide_change": "+11"
+            "fide_id": "1055615"
         },
         {
             "name": "Wierenga, Ja\u00ebl",
@@ -177,10 +144,7 @@
             "country": "NED",
             "birthday": "2006",
             "gender": "M",
-            "fide_id": "1058959",
-            "fide_rating": "2031",
-            "fide_games": "2",
-            "fide_change": "+13"
+            "fide_id": "1058959"
         },
         {
             "name": "Haan, Gertjan",
@@ -192,10 +156,7 @@
             "country": "NED",
             "birthday": "1996",
             "gender": "M",
-            "fide_id": "1039350",
-            "fide_rating": "1999",
-            "fide_games": "2",
-            "fide_change": "-22"
+            "fide_id": "1039350"
         },
         {
             "name": "Van Foreest, Nanne",
@@ -207,10 +168,7 @@
             "country": "NED",
             "birthday": "2007",
             "gender": "M",
-            "fide_id": "1052020",
-            "fide_rating": "2007",
-            "fide_games": "2",
-            "fide_change": "+10"
+            "fide_id": "1052020"
         },
         {
             "name": "Jonker, Jorik",
@@ -234,10 +192,7 @@
             "country": "NED",
             "birthday": "2001",
             "gender": "M",
-            "fide_id": "1098527",
-            "fide_rating": "1971",
-            "fide_games": "2",
-            "fide_change": "+27"
+            "fide_id": "1098527"
         },
         {
             "name": "Oord, Raymon",
@@ -249,10 +204,7 @@
             "country": "NED",
             "birthday": "1999",
             "gender": "M",
-            "fide_id": "1046110",
-            "fide_rating": "2011",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1046110"
         },
         {
             "name": "Timmer, Michel",
@@ -264,10 +216,7 @@
             "country": "NED",
             "birthday": "2003",
             "gender": "M",
-            "fide_id": "40104524",
-            "fide_rating": "1919",
-            "fide_games": "1",
-            "fide_change": "+3"
+            "fide_id": "40104524"
         },
         {
             "name": "Torenbosch, Jorn",
@@ -279,10 +228,7 @@
             "country": "NED",
             "birthday": "1996",
             "gender": "M",
-            "fide_id": "1056506",
-            "fide_rating": "1961",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1056506"
         },
         {
             "name": "Emmanuel, Rajkumar",
@@ -294,10 +240,7 @@
             "country": "IND",
             "birthday": "2001",
             "gender": "M",
-            "fide_id": "429002338",
-            "fide_rating": "1985",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "429002338"
         },
         {
             "name": "Offringa, Tjaart",
@@ -309,10 +252,7 @@
             "country": "NED",
             "birthday": "1986",
             "gender": "M",
-            "fide_id": "1020978",
-            "fide_rating": "2004",
-            "fide_games": "2",
-            "fide_change": "-1"
+            "fide_id": "1020978"
         },
         {
             "name": "Scheffer, Enno",
@@ -324,10 +264,7 @@
             "country": "NED",
             "birthday": "1954",
             "gender": "M",
-            "fide_id": "1049976",
-            "fide_rating": "2019",
-            "fide_games": "2",
-            "fide_change": "-21"
+            "fide_id": "1049976"
         },
         {
             "name": "Manenschijn, Wouter",
@@ -339,10 +276,7 @@
             "country": "NED",
             "birthday": "1997",
             "gender": "M",
-            "fide_id": "1043366",
-            "fide_rating": "1937",
-            "fide_games": "1",
-            "fide_change": "+8"
+            "fide_id": "1043366"
         },
         {
             "name": "Bloemhof, Ruben",
@@ -354,10 +288,7 @@
             "country": "NED",
             "birthday": "1996",
             "gender": "M",
-            "fide_id": "1083422",
-            "fide_rating": "1916",
-            "fide_games": "1",
-            "fide_change": "+7"
+            "fide_id": "1083422"
         },
         {
             "name": "Weitenberg, Jordi",
@@ -369,10 +300,7 @@
             "country": "NED",
             "birthday": "2000",
             "gender": "M",
-            "fide_id": "1096451",
-            "fide_rating": "1991",
-            "fide_games": "1",
-            "fide_change": "+16"
+            "fide_id": "1096451"
         },
         {
             "name": "Roorda, Maarten",
@@ -384,10 +312,7 @@
             "country": "NED",
             "birthday": "1977",
             "gender": "M",
-            "fide_id": "1030612",
-            "fide_rating": "1933",
-            "fide_games": "2",
-            "fide_change": "+3"
+            "fide_id": "1030612"
         },
         {
             "name": "Singelenberg, Hans",
@@ -399,10 +324,7 @@
             "country": "NED",
             "birthday": "2000",
             "gender": "M",
-            "fide_id": "40128865",
-            "fide_rating": "1788",
-            "fide_games": "2",
-            "fide_change": "+12"
+            "fide_id": "40128865"
         },
         {
             "name": "Brand, Niels",
@@ -414,10 +336,7 @@
             "country": "NED",
             "birthday": "1992",
             "gender": "M",
-            "fide_id": "1085107",
-            "fide_rating": "1931",
-            "fide_games": "1",
-            "fide_change": "+9"
+            "fide_id": "1085107"
         },
         {
             "name": "Boer, Jo\u00ebl",
@@ -429,10 +348,7 @@
             "country": "NED",
             "birthday": "2004",
             "gender": "M",
-            "fide_id": "40114430",
-            "fide_rating": "1870",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "40114430"
         },
         {
             "name": "Pouw, Marcel",
@@ -444,10 +360,7 @@
             "country": "NED",
             "birthday": "1968",
             "gender": "M",
-            "fide_id": "1002074",
-            "fide_rating": "1823",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1002074"
         },
         {
             "name": "Baars, Tije",
@@ -459,10 +372,7 @@
             "country": "NED",
             "birthday": "2002",
             "gender": "M",
-            "fide_id": "40102157",
-            "fide_rating": "1862",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "40102157"
         },
         {
             "name": "Spanjer, Joris",
@@ -474,10 +384,7 @@
             "country": "NED",
             "birthday": "2001",
             "gender": "M",
-            "fide_id": "1052772",
-            "fide_rating": "1890",
-            "fide_games": "1",
-            "fide_change": "+11"
+            "fide_id": "1052772"
         },
         {
             "name": "Hoogeboom, Arthur",
@@ -489,10 +396,7 @@
             "country": "NED",
             "birthday": "1982",
             "gender": "M",
-            "fide_id": "40108821",
-            "fide_rating": "1859",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "40108821"
         },
         {
             "name": "Van der Woude, Benjamin",
@@ -504,10 +408,7 @@
             "country": "NED",
             "birthday": "1995",
             "gender": "M",
-            "fide_id": "1033638",
-            "fide_rating": "1926",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1033638"
         },
         {
             "name": "Walinga, Eric Jan",
@@ -519,10 +420,7 @@
             "country": "NED",
             "birthday": "1961",
             "gender": "M",
-            "fide_id": "1011898",
-            "fide_rating": "1911",
-            "fide_games": "1",
-            "fide_change": "-9"
+            "fide_id": "1011898"
         },
         {
             "name": "Dijkstra, Edwin",
@@ -534,10 +432,7 @@
             "country": "NED",
             "birthday": "1984",
             "gender": "M",
-            "fide_id": "40117774",
-            "fide_rating": "1889",
-            "fide_games": "1",
-            "fide_change": "-9"
+            "fide_id": "40117774"
         },
         {
             "name": "Morsch, Tjeerd",
@@ -549,10 +444,7 @@
             "country": "NED",
             "birthday": "2001",
             "gender": "M",
-            "fide_id": "40120562",
-            "fide_rating": "1898",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "40120562"
         },
         {
             "name": "Veldman, Thomas",
@@ -576,10 +468,7 @@
             "country": "NED",
             "birthday": "2002",
             "gender": "M",
-            "fide_id": "1045830",
-            "fide_rating": "1868",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1045830"
         },
         {
             "name": "Sipkema, Willem",
@@ -591,10 +480,7 @@
             "country": "NED",
             "birthday": "1984",
             "gender": "M",
-            "fide_id": "1047965",
-            "fide_rating": "1895",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1047965"
         },
         {
             "name": "Hemmes, Maarten",
@@ -606,10 +492,7 @@
             "country": "NED",
             "birthday": "1988",
             "gender": "M",
-            "fide_id": "1020960",
-            "fide_rating": "1895",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1020960"
         },
         {
             "name": "Santema, Tjeerd",
@@ -621,10 +504,7 @@
             "country": "NED",
             "birthday": "1994",
             "gender": "M",
-            "fide_id": "1056492",
-            "fide_rating": "1898",
-            "fide_games": "1",
-            "fide_change": "-13"
+            "fide_id": "1056492"
         },
         {
             "name": "Jovanovic, Luka",
@@ -636,10 +516,7 @@
             "country": "NED",
             "birthday": "2006",
             "gender": "M",
-            "fide_id": "1091310",
-            "fide_rating": "1797",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1091310"
         },
         {
             "name": "Koning, Femke",
@@ -651,10 +528,7 @@
             "country": "NED",
             "birthday": "2000",
             "gender": "V",
-            "fide_id": "1053655",
-            "fide_rating": "1737",
-            "fide_games": "2",
-            "fide_change": "+14"
+            "fide_id": "1053655"
         },
         {
             "name": "Van Os, Ben",
@@ -666,10 +540,7 @@
             "country": "NED",
             "birthday": "1988",
             "gender": "M",
-            "fide_id": "1038699",
-            "fide_rating": "1807",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1038699"
         },
         {
             "name": "Jansen, Eric",
@@ -693,10 +564,7 @@
             "country": "NED",
             "birthday": "1988",
             "gender": "M",
-            "fide_id": "1050923",
-            "fide_rating": "1931",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1050923"
         },
         {
             "name": "Cleveringa, Writser",
@@ -708,10 +576,7 @@
             "country": "NED",
             "birthday": "1984",
             "gender": "M",
-            "fide_id": "1053604",
-            "fide_rating": "1865",
-            "fide_games": "1",
-            "fide_change": "+12"
+            "fide_id": "1053604"
         },
         {
             "name": "Hoekstra, Carl",
@@ -723,10 +588,7 @@
             "country": "NED",
             "birthday": "1958",
             "gender": "M",
-            "fide_id": "1011952",
-            "fide_rating": "1816",
-            "fide_games": "1",
-            "fide_change": "0"
+            "fide_id": "1011952"
         },
         {
             "name": "Jelsma, Remco",
@@ -738,10 +600,7 @@
             "country": "NED",
             "birthday": "1995",
             "gender": "M",
-            "fide_id": "1085778",
-            "fide_rating": "1836",
-            "fide_games": "1",
-            "fide_change": "+11"
+            "fide_id": "1085778"
         },
         {
             "name": "Van Putten, Anne",
@@ -753,10 +612,7 @@
             "country": "NED",
             "birthday": "1992",
             "gender": "V",
-            "fide_id": "1071505",
-            "fide_rating": "1781",
-            "fide_games": "1",
-            "fide_change": "-3"
+            "fide_id": "1071505"
         },
         {
             "name": "Welling, Sophie",
@@ -768,10 +624,7 @@
             "country": "NED",
             "birthday": "1989",
             "gender": "V",
-            "fide_id": "1021478",
-            "fide_rating": "1783",
-            "fide_games": "1",
-            "fide_change": "0"
+            "fide_id": "1021478"
         },
         {
             "name": "Be, Rogier",
@@ -795,10 +648,7 @@
             "country": "NED",
             "birthday": "1988",
             "gender": "M",
-            "fide_id": "1045806",
-            "fide_rating": "1749",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1045806"
         },
         {
             "name": "Eremeev, Stanislav",
@@ -810,10 +660,7 @@
             "country": "FID",
             "birthday": "2008",
             "gender": "M",
-            "fide_id": "55793096",
-            "fide_rating": "1785",
-            "fide_games": "2",
-            "fide_change": "+31"
+            "fide_id": "55793096"
         },
         {
             "name": "De Jong, Anne-Dirk",
@@ -825,10 +672,7 @@
             "country": "NED",
             "birthday": "1997",
             "gender": "M",
-            "fide_id": "40113060",
-            "fide_rating": "1797",
-            "fide_games": "1",
-            "fide_change": "-6"
+            "fide_id": "40113060"
         },
         {
             "name": "Heijmans, Merlijn",
@@ -840,10 +684,7 @@
             "country": "NED",
             "birthday": "2000",
             "gender": "M",
-            "fide_id": "1086588",
-            "fide_rating": "1744",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1086588"
         },
         {
             "name": "Reitsma, Freerk",
@@ -855,10 +696,7 @@
             "country": "NED",
             "birthday": "1996",
             "gender": "M",
-            "fide_id": "1096419",
-            "fide_rating": "1816",
-            "fide_games": "2",
-            "fide_change": "-17"
+            "fide_id": "1096419"
         },
         {
             "name": "Van der Veen, Anne",
@@ -870,10 +708,7 @@
             "country": "NED",
             "birthday": "1964",
             "gender": "M",
-            "fide_id": "1017268",
-            "fide_rating": "1784",
-            "fide_games": "2",
-            "fide_change": "+7"
+            "fide_id": "1017268"
         },
         {
             "name": "Piek, Rosaline",
@@ -885,10 +720,7 @@
             "country": "NED",
             "birthday": "1997",
             "gender": "V",
-            "fide_id": "40109216",
-            "fide_rating": "1748",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "40109216"
         },
         {
             "name": "Prentner, Dylan",
@@ -900,10 +732,7 @@
             "country": "NED",
             "birthday": "2003",
             "gender": "M",
-            "fide_id": "1096400",
-            "fide_rating": "1612",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1096400"
         },
         {
             "name": "Kranendonk, Wout",
@@ -926,10 +755,7 @@
             "country": "NED",
             "birthday": "1994",
             "gender": "M",
-            "fide_id": "40108090",
-            "fide_rating": "1644",
-            "fide_games": "1",
-            "fide_change": "-19"
+            "fide_id": "40108090"
         },
         {
             "name": "Cats, Sven",
@@ -941,10 +767,7 @@
             "country": "NED",
             "birthday": "1998",
             "gender": "M",
-            "fide_id": "40125238",
-            "fide_rating": "1736",
-            "fide_games": "2",
-            "fide_change": "-2"
+            "fide_id": "40125238"
         },
         {
             "name": "Veenstra, Klaas-Jan",
@@ -956,10 +779,7 @@
             "country": "NED",
             "birthday": "1995",
             "gender": "M",
-            "fide_id": "40107574",
-            "fide_rating": "1702",
-            "fide_games": "2",
-            "fide_change": "+30"
+            "fide_id": "40107574"
         },
         {
             "name": "Timmer, Niels",
@@ -971,10 +791,7 @@
             "country": "NED",
             "birthday": "1998",
             "gender": "M",
-            "fide_id": "1089404",
-            "fide_rating": "1774",
-            "fide_games": "2",
-            "fide_change": "+28"
+            "fide_id": "1089404"
         },
         {
             "name": "Pronk, David",
@@ -986,10 +803,7 @@
             "country": "NED",
             "birthday": "2004",
             "gender": "M",
-            "fide_id": "1099094",
-            "fide_rating": "1707",
-            "fide_games": "1",
-            "fide_change": "+18"
+            "fide_id": "1099094"
         },
         {
             "name": "Aandewiel, Pascal",
@@ -1025,10 +839,7 @@
             "country": "NED",
             "birthday": "1995",
             "gender": "M",
-            "fide_id": "1099795",
-            "fide_rating": "1708",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1099795"
         },
         {
             "name": "De Jong, Lieuwe",
@@ -1040,10 +851,7 @@
             "country": "NED",
             "birthday": "1946",
             "gender": "M",
-            "fide_id": "40104010",
-            "fide_rating": "1738",
-            "fide_games": "1",
-            "fide_change": "-23"
+            "fide_id": "40104010"
         },
         {
             "name": "Ogurlu, Baran",
@@ -1055,10 +863,7 @@
             "country": "NED",
             "birthday": "1998",
             "gender": "M",
-            "fide_id": "40126870",
-            "fide_rating": "1745",
-            "fide_games": "5",
-            "fide_change": "0"
+            "fide_id": "40126870"
         },
         {
             "name": "Gay, Aurore",
@@ -1070,10 +875,7 @@
             "country": "NED",
             "birthday": "1996",
             "gender": "V",
-            "fide_id": "1086995",
-            "fide_rating": "1674",
-            "fide_games": "2",
-            "fide_change": "+6"
+            "fide_id": "1086995"
         },
         {
             "name": "Van der Tuuk-Burgsma, Maria",
@@ -1085,10 +887,7 @@
             "country": "NED",
             "birthday": "1996",
             "gender": "V",
-            "fide_id": "1057839",
-            "fide_rating": "1717",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1057839"
         },
         {
             "name": "Tilburgs, Mark",
@@ -1100,10 +899,7 @@
             "country": "NED",
             "birthday": "1993",
             "gender": "M",
-            "fide_id": "40126820",
-            "fide_rating": "1759",
-            "fide_games": "1",
-            "fide_change": "+25"
+            "fide_id": "40126820"
         },
         {
             "name": "Visee, Thijs",
@@ -1115,10 +911,7 @@
             "country": "NED",
             "birthday": "1997",
             "gender": "M",
-            "fide_id": "40109399",
-            "fide_rating": "1689",
-            "fide_games": "1",
-            "fide_change": "-14"
+            "fide_id": "40109399"
         },
         {
             "name": "Van der Graaf, Pieter",
@@ -1130,10 +923,7 @@
             "country": "NED",
             "birthday": "2003",
             "gender": "M",
-            "fide_id": "1053035",
-            "fide_rating": "1681",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1053035"
         },
         {
             "name": "De Vries, Stijn",
@@ -1145,10 +935,7 @@
             "country": "NED",
             "birthday": "1998",
             "gender": "M",
-            "fide_id": "40120538",
-            "fide_rating": "1744",
-            "fide_games": "5",
-            "fide_change": "0"
+            "fide_id": "40120538"
         },
         {
             "name": "De Kleine, Rick",
@@ -1160,10 +947,7 @@
             "country": "NED",
             "birthday": "1995",
             "gender": "M",
-            "fide_id": "1088149",
-            "fide_rating": "1685",
-            "fide_games": "1",
-            "fide_change": "+1"
+            "fide_id": "1088149"
         },
         {
             "name": "Ferwerda, Famke",
@@ -1187,10 +971,7 @@
             "country": "NED",
             "birthday": "1968",
             "gender": "M",
-            "fide_id": "1016091",
-            "fide_rating": "1701",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1016091"
         },
         {
             "name": "Lutjeboer, Thijs",
@@ -1225,10 +1006,7 @@
             "country": "NED",
             "birthday": "1991",
             "gender": "M",
-            "fide_id": "1085948",
-            "fide_rating": "1680",
-            "fide_games": "1",
-            "fide_change": "+22"
+            "fide_id": "1085948"
         },
         {
             "name": "Kampstra, Remco",
@@ -1252,10 +1030,7 @@
             "country": "GER",
             "birthday": "1999",
             "gender": "M",
-            "fide_id": "34643702",
-            "fide_rating": "1564",
-            "fide_games": "1",
-            "fide_change": "+11"
+            "fide_id": "34643702"
         },
         {
             "name": "Desouza, Cleo",
@@ -1326,10 +1101,7 @@
             "country": "NED",
             "birthday": "1989",
             "gender": "V",
-            "fide_id": "1057960",
-            "fide_rating": "1522",
-            "fide_games": "0",
-            "fide_change": "0"
+            "fide_id": "1057960"
         },
         {
             "name": "Terwisscha van Scheltinga, Vera",
